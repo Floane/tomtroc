@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg
+PUBLIC "-//W3C//DTD SVG 1.1//EN"
+       "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="103 17 578 474" width="475px" height="457px" xmlns="http://www.w3.org/2000/svg" version="1.1">
+   <line x1="289" y1="329" x2="299" y2="329" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="472" y1="302" x2="482" y2="302" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="299" y1="329" x2="472" y2="302" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="296.5" y1="329" x2="292.96446609407" y2="332.53553390593" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="296.5" y1="329" x2="292.96446609407" y2="325.46446609407" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="477" y1="302" x2="473.46446609407" y2="305.53553390593" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="477" y1="302" x2="473.46446609407" y2="298.46446609407" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="553" y1="82" x2="563" y2="82" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="573" y1="302" x2="563" y2="302" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="563" y1="82" x2="573" y2="302" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="560.5" y1="82" x2="556.96446609407" y2="85.535533905933" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="560.5" y1="82" x2="556.96446609407" y2="78.464466094067" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="568" y1="302" x2="571.53553390593" y2="305.53553390593" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="568" y1="302" x2="571.53553390593" y2="298.46446609407" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="553" y1="102" x2="563" y2="102" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="573" y1="302" x2="563" y2="302" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="563" y1="102" x2="573" y2="302" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="560.5" y1="102" x2="556.96446609407" y2="105.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="560.5" y1="102" x2="556.96446609407" y2="98.464466094067" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="568" y1="302" x2="571.53553390593" y2="305.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="568" y1="302" x2="571.53553390593" y2="298.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="236" y1="114" x2="246" y2="114" style="stroke:#333;stroke-width:1;"/>
+   <line x1="446" y1="62" x2="456" y2="62" style="stroke:#333;stroke-width:1;"/>
+   <line x1="246" y1="114" x2="446" y2="62" style="stroke:#333;stroke-width:1;"/>
+   <line x1="243.5" y1="114" x2="239.96446609407" y2="117.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="243.5" y1="114" x2="239.96446609407" y2="110.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="451" y1="62" x2="447.46446609407" y2="65.535533905933" style="stroke:#333;stroke-width:2;"/>
+   <line x1="451" y1="62" x2="447.46446609407" y2="58.464466094067" style="stroke:#333;stroke-width:2;"/>
+   <line x1="236" y1="134" x2="246" y2="134" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="472" y1="302" x2="482" y2="302" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="246" y1="134" x2="472" y2="302" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="243.5" y1="134" x2="239.96446609407" y2="137.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="243.5" y1="134" x2="239.96446609407" y2="130.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="477" y1="302" x2="473.46446609407" y2="305.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="477" y1="302" x2="473.46446609407" y2="298.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <rect width="90" height="20" x="199" y="279" style="fill:#007;stroke:black;"/>
+   <text width="90" height="20" x="204" y="293" style="fill:#fff;" font-family="Arial" font-size="16px"> book</text>
+   <rect width="90" height="20" x="199" y="299" style="fill:#aea;stroke:black;"/>
+   <text width="90" height="20" x="204" y="313" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="90" height="20" x="199" y="319" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="204" y="333" style="fill:black;" font-family="Arial" font-size="16px">user_id</text>
+   <rect width="90" height="20" x="199" y="339" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="204" y="353" style="fill:black;" font-family="Arial" font-size="16px">title</text>
+   <rect width="90" height="20" x="199" y="359" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="204" y="373" style="fill:black;" font-family="Arial" font-size="16px">author</text>
+   <rect width="90" height="20" x="199" y="379" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="204" y="393" style="fill:black;" font-family="Arial" font-size="16px">image</text>
+   <rect width="90" height="20" x="199" y="399" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="204" y="413" style="fill:black;" font-family="Arial" font-size="16px">description</text>
+   <rect width="90" height="20" x="199" y="419" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="204" y="433" style="fill:black;" font-family="Arial" font-size="16px">is_available</text>
+   <rect width="90" height="20" x="199" y="439" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="204" y="453" style="fill:black;" font-family="Arial" font-size="16px">created_at</text>
+   <rect width="97" height="20" x="456" y="32" style="fill:#007;stroke:black;"/>
+   <text width="97" height="20" x="461" y="46" style="fill:#fff;" font-family="Arial" font-size="16px"> conversation</text>
+   <rect width="97" height="20" x="456" y="52" style="fill:#aea;stroke:black;"/>
+   <text width="97" height="20" x="461" y="66" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="97" height="20" x="456" y="72" style="fill:none;stroke:black;"/>
+   <text width="97" height="20" x="461" y="86" style="fill:black;" font-family="Arial" font-size="16px">user_one_id</text>
+   <rect width="97" height="20" x="456" y="92" style="fill:none;stroke:black;"/>
+   <text width="97" height="20" x="461" y="106" style="fill:black;" font-family="Arial" font-size="16px">user_two_id</text>
+   <rect width="97" height="20" x="456" y="112" style="fill:none;stroke:black;"/>
+   <text width="97" height="20" x="461" y="126" style="fill:black;" font-family="Arial" font-size="16px">created_at</text>
+   <rect width="118" height="20" x="118" y="64" style="fill:#007;stroke:black;"/>
+   <text width="118" height="20" x="123" y="78" style="fill:#fff;" font-family="Arial" font-size="16px"> message</text>
+   <rect width="118" height="20" x="118" y="84" style="fill:#aea;stroke:black;"/>
+   <text width="118" height="20" x="123" y="98" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="118" height="20" x="118" y="104" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="123" y="118" style="fill:black;" font-family="Arial" font-size="16px">conversation_id</text>
+   <rect width="118" height="20" x="118" y="124" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="123" y="138" style="fill:black;" font-family="Arial" font-size="16px">sender_id</text>
+   <rect width="118" height="20" x="118" y="144" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="123" y="158" style="fill:black;" font-family="Arial" font-size="16px">content</text>
+   <rect width="118" height="20" x="118" y="164" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="123" y="178" style="fill:black;" font-family="Arial" font-size="16px">created_at</text>
+   <rect width="81" height="20" x="482" y="272" style="fill:#007;stroke:black;"/>
+   <text width="81" height="20" x="487" y="286" style="fill:#fff;" font-family="Arial" font-size="16px"> user</text>
+   <rect width="81" height="20" x="482" y="292" style="fill:#aea;stroke:black;"/>
+   <text width="81" height="20" x="487" y="306" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="81" height="20" x="482" y="312" style="fill:none;stroke:black;"/>
+   <text width="81" height="20" x="487" y="326" style="fill:black;" font-family="Arial" font-size="16px">username</text>
+   <rect width="81" height="20" x="482" y="332" style="fill:none;stroke:black;"/>
+   <text width="81" height="20" x="487" y="346" style="fill:black;" font-family="Arial" font-size="16px">email</text>
+   <rect width="81" height="20" x="482" y="352" style="fill:none;stroke:black;"/>
+   <text width="81" height="20" x="487" y="366" style="fill:black;" font-family="Arial" font-size="16px">password</text>
+   <rect width="81" height="20" x="482" y="372" style="fill:none;stroke:black;"/>
+   <text width="81" height="20" x="487" y="386" style="fill:black;" font-family="Arial" font-size="16px">avatar</text>
+   <rect width="81" height="20" x="482" y="392" style="fill:none;stroke:black;"/>
+   <text width="81" height="20" x="487" y="406" style="fill:black;" font-family="Arial" font-size="16px">created_at</text>
+</svg>
