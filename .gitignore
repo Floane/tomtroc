@@ -1,0 +1,11 @@
+/config/config.php
+.env
+/public/uploads/*
+!/public/uploads/.gitkeep
+/node_modules/
+.vscode/
+.idea/
+*.sublime-*
+.DS_Store
+Thumbs.db
+*.log
