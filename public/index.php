@@ -1,3 +1,9 @@
 <?php
+
 declare(strict_types=1);
-echo 'TomTroc - environnement opérationnel';
+
+require_once dirname(__DIR__) . '/src/Autoloader.php';
+
+\App\Autoloader::register();
+
+(new \App\Router())->run();
